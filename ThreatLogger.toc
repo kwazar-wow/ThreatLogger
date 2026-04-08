@@ -1,0 +1,8 @@
+## Interface: 120001, 120000, 110207, 50503, 20505, 11508
+## Title: Threat Logger
+## Notes: Logs combat threat on target to SavedVariables
+## Author: Kwazar
+## Version: 1.1
+## SavedVariables: ThreatLoggerDB, ThreatLoggerSettings
+
+ThreatLogger.lua
